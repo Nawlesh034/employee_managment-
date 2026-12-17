@@ -1,0 +1,7 @@
+# Only the settings this project needs. Everything else uses Supabase defaults.
+
+[functions.ai]
+# Our function is plain JavaScript, so point Supabase at index.js
+entrypoint = "./functions/ai/index.js"
+# The app uses hardcoded demo users (no Supabase Auth), so skip JWT checks
+verify_jwt = false
